@@ -6,3 +6,4 @@ data/raw/
 checkpoints/ 
 wandb/
 .env
+src/photon_net/data/training_data.pkl
