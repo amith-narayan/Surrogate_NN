@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/photon_net.egg-info/PKG-INFO
+src/photon_net.egg-info/SOURCES.txt
+src/photon_net.egg-info/dependency_links.txt
+src/photon_net.egg-info/requires.txt
+src/photon_net.egg-info/top_level.txt
+src/photon_net/data/generating_training_data.py

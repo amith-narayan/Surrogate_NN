@@ -1,0 +1,10 @@
+torch
+numpy
+pyyaml
+matplotlib
+
+[dev]
+pytest
+black
+ruff
+pre-commit
